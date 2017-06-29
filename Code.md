@@ -1,5 +1,3 @@
-# Code
-
 ## Directory Layout
 `````
 traceResearch 
