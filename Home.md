@@ -12,6 +12,9 @@ Mosfet board
 Pump    
 Syringe Holder   
 
+### Prequisites
+Used Arudino 1.8
+
 ## Directory Layout
 `````
 traceResearch 
