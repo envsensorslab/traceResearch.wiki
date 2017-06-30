@@ -1,9 +1,9 @@
 ## Current Files
 
-### Arudion Current Draw
+### Arudino Current Draw.xlsx
 Contains information regarding different configurations of the Arudino setup and the corresponding current draw. This excel sheet gives an idea of what the current draw is of each componenent. Also, data from this sheet can be used to determine areas for power improvment. Note: The Essential code is now fully integrated with the new sleep method, so the data from the first sleep method is not as relevant. 
 
-### Arudino Pinout
+### Arudino Pinout.xlsx
 Contains the system pinout for all the components. All connections are relative to the Pro min pins. Also, certain pins need pull down resistors. The Pins with the * are pins that require a pull down resistor
 
 ### Flowrate data new motor controller.xlsx
