@@ -37,10 +37,10 @@ traceResearch
 ### Arudino Libraries
 Contains all the libraries that are used by the code. No outside libraries are needed since all these libraries are modified to work with the code.
 
-### Diagrams
+### [Syringe Calibration](Diagrams)
 Contains calibration/data for motor etc. The data from these sheets are used to calibrate the flow rates etc
 
-### Essential Code
+###  [Essential Code](Code)
 Here contains the essential code to run the program. The two main programs are setupMode and OperationMode. First the setupMode is run to set up the system, then the operation Mode is run to actually execute the program. This is explain more later. Also, the Macro excel sheets are used for proper formatting of the files on the SD card. It will also guarantee the correct naming convention of the files generated.
 
 ### Examples
@@ -49,4 +49,4 @@ Here contains Arudino sketches for various testing code that was used in develop
 
 ## Other Pages
 ### [Code Operation](Code)
-### [Syringe Calibration](SyringeCalibration)
+### [Syringe Calibration](Diagrams)
