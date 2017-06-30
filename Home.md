@@ -8,9 +8,9 @@ ADC1115: https://www.adafruit.com/product/1085
 uSD card reader: https://www.adafruit.com/product/254
 
 ### Other connected perhiperals
-Mosfet board 
-Pump 
-Syringe Holder
+Mosfet board    
+Pump    
+Syringe Holder   
 
 ## Directory Layout
 `````
