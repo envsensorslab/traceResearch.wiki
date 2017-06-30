@@ -37,7 +37,7 @@ traceResearch
 ### Arudino Libraries
 Contains all the libraries that are used by the code. No outside libraries are needed since all these libraries are modified to work with the code.
 
-### [Syringe Calibration](Diagrams)
+### [Diagrams](Diagrams)
 Contains calibration/data for motor etc. The data from these sheets are used to calibrate the flow rates etc
 
 ###  [Essential Code](Code)
