@@ -14,4 +14,4 @@ Syringe Holder
 
 ## Other Pages
 ### [Code Operation](Code)
-### [Syringe Calibration](Syringe Calibration)
+### [Syringe Calibration](SyringeCalibration)
