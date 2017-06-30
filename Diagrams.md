@@ -13,3 +13,11 @@ Contains a lot of data regarding flow rates for the new pump controller. Data is
 This sheet contains data regarding keeping the pumping time constant and flow rate constant and trying to create an equation for the duty cycle in terms of VCC voltage. Using the equations found from Flow Rate Data sheet, I found what the corresponding duty cycle should be for each VCC voltage at 4mL/s and 6mL/s. Then I conducted tests at those duty cycles to find out how well the assumption held up. As shown from the data, it held up pretty nicely. Towards the bottom I graphed out the trendline and it found to correlate well and also be linear. Therefore, depending on the VCC voltage, the duty cycle can be set properly to allow for a constant flow rate.
 #### Sheet2
 This is more misc data that may not be as relevant. This contains data finding out for each VCC voltage what was the duty cycle vs Flow Rate data.
+### Mosfet Pinout.pdf
+Contains the pinout for the Syringe Mosfet Board. 
+### Pump Circuit Diagram.pdf
+Contains the circuit diagram of the new pump motor controller
+### SDcard_EEPROM format.xlsx
+Contains the memory layout of the EEPROM and the SD card. 
+### Sample-times.xlsx
+Contains a lot of calibration data for the pressure sensor, temp sensor etc
