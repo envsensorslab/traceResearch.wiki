@@ -12,4 +12,6 @@ Mosfet board
 Pump 
 Syringe Holder
 
+## Other Pages
 ### [Code Operation](Code)
+### [Syringe Calibration](Syringe Calibration)
