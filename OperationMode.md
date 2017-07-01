@@ -17,6 +17,8 @@ The pressure based sleep is used when the system is waiting for a pressue to tri
 The time based sleep uses the RTC alarms to trigger the interrupt, while the pressure based sleep used the ALERT pin of the ADC to trigger the intterupt.    
 When the system is sleeping, everything is disabled except for the interrupt wake up. Furthermore, before going to sleep the sensor enable pin is turned off which disabled all the sensors, including the SD card. Therefore when the system wakes up, the SD card is reinitalized.
 
+Notes: When  the system is sleeping for time, the ADC is disabled (note there is a minor bug, notes [here](ToDo)
+
 #### Syringe iteration
 The syringe iteration function occurs when the next set of syringes needs to be loaded into memmory. The syringes are loaded 50 at a time and there are 100 stored in the EEPROM. Therefore the first 100 syringes are loaded in the setup mode, then when the operation mode hits syrigne 51, syringes 101-150 are loaded from the sd card, and replace syringes 1-50 in EEPROM. Then when Syringe 101 is hit, Syringes 151-200 are loaded from the SD card and replace syringes 51-100. These process is repeated until the syringes run out. More specificially the number of syringes iterated is loaded from the config file during the setupmode. 
 
