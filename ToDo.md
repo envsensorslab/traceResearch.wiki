@@ -1,0 +1,9 @@
+## Changes that need to be implemented/I was not able to finish
+### Fix the pump sequence
+Right now the pump sequence is only varied by the pumping time since I was testing with a constant VCC. In the diagrams folder I have the pump flow rate data which contains information regarding the new changes. On Sheet1 there are graphs with the duty cycle vs VCC graphs. This equation should be implemented to determine the duty cycle neccessary for the particular vcc (since the battery VCC will change over time). So currently the pump flow rate is constant and the time is varied but instead, the pump time should be held consant (10seconds), the current VCC battery voltage should be determined and from that data, use the equation to determine the proper duty cycle to keep a constant flow rate. We determined that having a constant flow rate, and varying the duty cycle is a safer method then other options like keeping duty cycle constant, varying time etc. Right now the duty cycles are consant determined by the header forwardSpeedControl and reverseSpeedControl. These should be made variables and modified occurding to the equation selected.
+
+### Clean up log prints/serial prints
+Right now there are a lot of debuging and unncessary prints that I used. Once development is done, only the essential comments that are relevant to the user should be kept. Furthermore, the error conditions should be better defined in failing scenarios.
+
+### ADC assertion error
+Once bug that I found was that when the system tries to go to sleep for time, it seems like the ADC will stay asserted for a little bit of time until deasserting. This causes the system to constantly wake up for that period of time. Since I have other checks to prevent the system from actuating, there are not bad consequences, expect that is wakes up unncessarily/wastes battery. Try to find the root cause. When the system goes to sleep for pressure, the issue never occurs.
