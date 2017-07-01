@@ -1,8 +1,8 @@
 ## Files
 [Excel Macros](ExcelMacros)    
 [Operation Mode](OperationMode)  
-[Setup Mode](SetupMode)
-[Things to do](ToDo)
+[Setup Mode](SetupMode)    
+[Things To Do](ToDo)
 
 ## User manual
 Two important modes, setup mode and operation mode.
