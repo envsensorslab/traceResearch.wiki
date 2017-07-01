@@ -20,5 +20,10 @@ When the system is sleeping, everything is disabled except for the interrupt wak
 #### Syringe iteration
 The syringe iteration function occurs when the next set of syringes needs to be loaded into memmory. The syringes are loaded 50 at a time and there are 100 stored in the EEPROM. Therefore the first 100 syringes are loaded in the setup mode, then when the operation mode hits syrigne 51, syringes 101-150 are loaded from the sd card, and replace syringes 1-50 in EEPROM. Then when Syringe 101 is hit, Syringes 151-200 are loaded from the SD card and replace syringes 51-100. These process is repeated until the syringes run out. More specificially the number of syringes iterated is loaded from the config file during the setupmode. 
 
+#### Logprint
+This function saves data in the SD card. The file is indicated by the ENUM for the log type. Further, the time stamp is saved with every log print. Also, the log level is defined for each log, to determine the importance. This way, the file can be imported to excel and a search can easily be done for errors etc.
+
+#### Pump Sequence
+The pump sequence occurs by first forward pumping to flush the system, then the syringe is actuated and lastly the reverse pumping occurs to fill the syringe. The time and the flow rates are currently hardcoded but dymanic values need to be loaded. Right now in the config file, forward flush times, reverse pump times and pump start times are defined but these values need to be deprecated. Instead, from the diagrams folder, the equation of duty cycle vs vcc needs to be defined and that should be used instead. Therefore, the pumping time should be hardcoded to 10 seconds and instead the duty cycle should be changed (this changed was made towards the end so I could not implment it)
 
 
