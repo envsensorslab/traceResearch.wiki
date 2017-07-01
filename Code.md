@@ -2,6 +2,7 @@
 [Excel Macros](ExcelMacros)    
 [Operation Mode](OperationMode)  
 [Setup Mode](SetupMode)
+[Things to do](ToDo)
 
 ## User manual
 Two important modes, setup mode and operation mode.
