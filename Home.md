@@ -26,7 +26,11 @@ traceResearch
 ├── Diagrams/   
 │   ├── Arudino Current Draw   
 │   ├── Arudino Pinout
-│   └── Flowrate data new motor controller
+│   ├── Flowrate data new motor controller
+│   ├── Mosfet Pinout
+│   ├── Pump Circuit Diagram
+│   ├── Sample-times
+│   └──SDcard_EEPROM format
 ├── Essential Code/   
 │   ├── Macro Excel Sheets   
 │   │   ├── ConfigFileSet    
