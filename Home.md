@@ -52,8 +52,3 @@ Here contains the essential code to run the program. The two main programs are s
 
 ### Examples
 Here contains Arudino sketches for various testing code that was used in development. These sketches are used for isolating certain features for testing or validation. Code in this directory is not needed but can be used for debugging.
-
-
-## Other Pages
-### [Code Operation](Code)
-### [Syringe Calibration](Diagrams)
