@@ -30,7 +30,7 @@ traceResearch
 │   ├── Mosfet Pinout
 │   ├── Pump Circuit Diagram
 │   ├── Sample-times
-│   └──SDcard_EEPROM format
+│   └── SDcard_EEPROM format
 ├── Essential Code/   
 │   ├── Macro Excel Sheets   
 │   │   ├── ConfigFileSet    
